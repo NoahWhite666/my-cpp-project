@@ -28,5 +28,17 @@
   "command": "/usr/bin/g++   -g -std=gnu++20 -o CMakeFiles/lecture01_basics.dir/labaratornaya4.cpp.o -c /home/noah/Документы/GitHub/my-cpp-project/labaratornaya4.cpp",
   "file": "/home/noah/Документы/GitHub/my-cpp-project/labaratornaya4.cpp",
   "output": "CMakeFiles/lecture01_basics.dir/labaratornaya4.cpp.o"
+},
+{
+  "directory": "/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya5",
+  "command": "/usr/bin/g++   -g -std=gnu++20 -o CMakeFiles/labarotornaya5.dir/main.cpp.o -c /home/noah/Документы/GitHub/my-cpp-project/labaratornaya5/main.cpp",
+  "file": "/home/noah/Документы/GitHub/my-cpp-project/labaratornaya5/main.cpp",
+  "output": "labaratornaya5/CMakeFiles/labarotornaya5.dir/main.cpp.o"
+},
+{
+  "directory": "/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya5",
+  "command": "/usr/bin/g++   -g -std=gnu++20 -o CMakeFiles/labarotornaya5.dir/labaratornaya5.cpp.o -c /home/noah/Документы/GitHub/my-cpp-project/labaratornaya5/labaratornaya5.cpp",
+  "file": "/home/noah/Документы/GitHub/my-cpp-project/labaratornaya5/labaratornaya5.cpp",
+  "output": "labaratornaya5/CMakeFiles/labarotornaya5.dir/labaratornaya5.cpp.o"
 }
 ]

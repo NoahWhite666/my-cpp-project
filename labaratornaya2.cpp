@@ -62,14 +62,14 @@ void task1() {
 
    printTitle("3. РАСПАКОВКА НАТУРАЛЬНОГО ЧИСЛА");
 
-    int val=0;
+    int val;
     cout << "Число: ";
     cin >> val;
 
     cout << "Цифры: ";
     while (val > 0) {
         cout << val % 10 << ""; 
-        val /= 10;
+        val =/ 10;
     }
 
     printBlank();

@@ -129,6 +129,19 @@ lecture01_basics/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/build
 .PHONY : lecture01_basics/fast
 
+#=============================================================================
+# Target rules for targets named labarotornaya5
+
+# Build rule for target.
+labarotornaya5: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labarotornaya5
+.PHONY : labarotornaya5
+
+# fast build rule for target.
+labarotornaya5/fast:
+	$(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labarotornaya5.dir/build.make labaratornaya5/CMakeFiles/labarotornaya5.dir/build
+.PHONY : labarotornaya5/fast
+
 funk.o: funk.cpp.o
 .PHONY : funk.o
 
@@ -257,6 +270,7 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... labarotornaya5"
 	@echo "... lecture01_basics"
 	@echo "... funk.o"
 	@echo "... funk.i"

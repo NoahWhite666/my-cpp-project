@@ -215,6 +215,15 @@ CMAKE_TAPI:FILEPATH=CMAKE_TAPI-NOTFOUND
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 
 //Value Computed by CMake
+labarotornaya5_BINARY_DIR:STATIC=/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya5
+
+//Value Computed by CMake
+labarotornaya5_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+labarotornaya5_SOURCE_DIR:STATIC=/home/noah/Документы/GitHub/my-cpp-project/labaratornaya5
+
+//Value Computed by CMake
 lecture01_basics_BINARY_DIR:STATIC=/home/noah/Документы/GitHub/my-cpp-project/build
 
 //Value Computed by CMake
@@ -326,7 +335,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=1
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=2
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP

@@ -1,10 +1,13 @@
 #include "labaratornaya4.hpp"
 #include "funk.hpp"
 
+#include <cstdint>
 #include <iostream>
 using std::cout;
 using std::cin;
 using std::endl;
+
+using uint = std::uint32_t;
 
 void task6() {
     
@@ -13,12 +16,26 @@ void task6() {
     printBlank();
     
     cout <<"Введите число x: ";
-    u_int x;
+    uint x;
     cin >> x;
     cout <<"Введите номер бита i: ";
-    u_int i;                     // объявляем число x и номер бита i
-    cin >> i;                // считываем оба числа с клавиатуры
-    x = x | (1 << i);             // 1 << i ставит единицу в i-й бит, а | переносит её в число x
-    cout << " Ответ: " << x << endl; // выводим получившееся число
+    uint i;                  
+    cin >> i;                
+    x = x | (1 << i);          
+    cout << " Ответ: " << x << endl;
      
 }
+
+//      1010 = x
+// or
+// 100000000 = (1 << i)
+// 100001010 = x
+
+/*
+a|b
+
+0|0 0
+0|1 1
+1|0 1
+1|1 1
+*/

@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/labarotornaya5.dir/main.cpp.o CMakeFiles/labarotornaya5.dir/labaratornaya5.cpp.o -o labarotornaya5 

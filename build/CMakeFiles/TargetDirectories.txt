@@ -1,3 +1,6 @@
 /home/noah/Документы/GitHub/my-cpp-project/build/CMakeFiles/lecture01_basics.dir
 /home/noah/Документы/GitHub/my-cpp-project/build/CMakeFiles/edit_cache.dir
 /home/noah/Документы/GitHub/my-cpp-project/build/CMakeFiles/rebuild_cache.dir
+/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya5/CMakeFiles/labarotornaya5.dir
+/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya5/CMakeFiles/edit_cache.dir
+/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya5/CMakeFiles/rebuild_cache.dir

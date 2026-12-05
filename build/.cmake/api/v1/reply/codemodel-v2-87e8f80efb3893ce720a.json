@@ -6,6 +6,10 @@
 			[
 				{
 					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
 					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
 					"minimumCMakeVersion" : 
 					{
@@ -13,6 +17,21 @@
 					},
 					"projectIndex" : 0,
 					"source" : ".",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "labaratornaya5",
+					"jsonFile" : "directory-labaratornaya5-Debug-1c43749f18690a9a4bd5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "labaratornaya5",
 					"targetIndexes" : 
 					[
 						0
@@ -23,11 +42,27 @@
 			"projects" : 
 			[
 				{
+					"childIndexes" : 
+					[
+						1
+					],
 					"directoryIndexes" : 
 					[
 						0
 					],
 					"name" : "lecture01_basics",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "labarotornaya5",
+					"parentIndex" : 0,
 					"targetIndexes" : 
 					[
 						0
@@ -36,6 +71,13 @@
 			],
 			"targets" : 
 			[
+				{
+					"directoryIndex" : 1,
+					"id" : "labarotornaya5::@3160ab298761301fba35",
+					"jsonFile" : "target-labarotornaya5-Debug-ff2d43acc48d4927da47.json",
+					"name" : "labarotornaya5",
+					"projectIndex" : 1
+				},
 				{
 					"directoryIndex" : 0,
 					"id" : "lecture01_basics::@6890427a1f51a3e7e1df",

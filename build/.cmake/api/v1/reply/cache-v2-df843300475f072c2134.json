@@ -767,7 +767,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "1"
+			"value" : "2"
 		},
 		{
 			"name" : "CMAKE_OBJCOPY",
@@ -1156,6 +1156,42 @@
 			],
 			"type" : "INTERNAL",
 			"value" : "TRUE"
+		},
+		{
+			"name" : "labarotornaya5_BINARY_DIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "/home/noah/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/GitHub/my-cpp-project/build/labaratornaya5"
+		},
+		{
+			"name" : "labarotornaya5_IS_TOP_LEVEL",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "OFF"
+		},
+		{
+			"name" : "labarotornaya5_SOURCE_DIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "/home/noah/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/GitHub/my-cpp-project/labaratornaya5"
 		},
 		{
 			"name" : "lecture01_basics_BINARY_DIR",
