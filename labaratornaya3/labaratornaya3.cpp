@@ -3,13 +3,14 @@
 
 #include <iostream>
 #include <utility>
+
 using std::cout;
 using std::cin;
 using std::endl;
 using std::swap;
 
 // 1. Считает сумму цифр числа
-/*
+
 int summ(int x) {
     int resultSumm = 0;
     while (x > 0) {              
@@ -58,14 +59,14 @@ bool check(int a, int b) {
     if (maxNumber(a) != maxNumber(b)) return maxNumber(a) > maxNumber(b); 
     return a > b;                                               
 }
-*/
+
 
 //ЗАДАНИЯ------------
 
 // ЗАДАНИЕ 1: отсортировать по убыванию, если НЕТ чисел из одинаковых цифр
 
 void task2() {
-/*
+
     printBigTitle("....ЛАБАРАТОРНАЯ №3....");
     printTitle("ЗАДАНИЕ 1. СОРТИРОВКА ПО УБЫВАНИЮ");
     int n, a[10000];                       
@@ -96,11 +97,11 @@ void task2() {
     }
 cout << "Результат: ";
     for (int i = 0; i < n; ++i) cout << a[i] << endl;
-*/
+
     }
 
 void task3() {
-    /*
+    
     printTitle("ЗАДАНИЕ 2. СОРТИРОВКА ПО СУММЕ ЦИФР, ПО МАКСИМАЛЬНОЙ ЦИФРЕ И ПО ЧИСЛУ");
     int n, a[1000];                       
     cout << "Введите количество чисел: ";
@@ -122,12 +123,12 @@ void task3() {
     cout << "Результат: ";
     for (int i = 0; i < n; ++i) cout << a[i] << endl; 
     printBlank();
-    */
+    
 }
 
 // ЗАДАНИЕ 3: найти строку матрицы с самой большой суммой и прибавить к ней 1
 void task4() {
-    /*
+    
     printTitle("ЗАДАНИЕ 3. НАЙТИ СТРОКУ С САМОЙ БОЛЬШОЙ СУММОЙ И ПРИБАВИТЬ К НЕЙ 1");           
     cout << "Введите количество строк и столбцов (n m): ";
     int n, m, a[100][100];
@@ -154,12 +155,12 @@ void task4() {
         for (int j = 0; j < m; ++j) cout << a[i][j] << endl;                
     }
     printBlank();
-    */
+    
 }
 
 // ЗАДАНИЕ 4: удалить числа с суммой цифр 10, а палиндромы продублировать
 void task5() {
-    /*
+    
     printTitle("ЗАДАНИЕ 4. УДАЛЕНИЕ ЧИСЕЛ С СУММОЙ ЦИФР 10, ДУБЛИРОВАНИЕ ПАЛИНДРОМОВ");                   
     int n, a[20000];    
     cin >> n;                   
@@ -191,5 +192,5 @@ void task5() {
 
     cout << "Результат: ";
     for (int i = 0; i < k; ++i) cout << a[i] << endl;
-    */
+    
 }

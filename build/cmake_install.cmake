@@ -44,6 +44,26 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
+  include("/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya1/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya2/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya3/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya4/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
   include("/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya5/cmake_install.cmake")
 endif()
 

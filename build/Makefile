@@ -117,37 +117,89 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named lecture01_basics
+# Target rules for targets named funk
 
 # Build rule for target.
-lecture01_basics: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 lecture01_basics
-.PHONY : lecture01_basics
+funk: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 funk
+.PHONY : funk
 
 # fast build rule for target.
-lecture01_basics/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/build
-.PHONY : lecture01_basics/fast
+funk/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/funk.dir/build.make CMakeFiles/funk.dir/build
+.PHONY : funk/fast
 
 #=============================================================================
-# Target rules for targets named labarotornaya5
+# Target rules for targets named labaratornaya1
 
 # Build rule for target.
-labarotornaya5: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labarotornaya5
-.PHONY : labarotornaya5
+labaratornaya1: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labaratornaya1
+.PHONY : labaratornaya1
 
 # fast build rule for target.
-labarotornaya5/fast:
-	$(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labarotornaya5.dir/build.make labaratornaya5/CMakeFiles/labarotornaya5.dir/build
-.PHONY : labarotornaya5/fast
+labaratornaya1/fast:
+	$(MAKE) $(MAKESILENT) -f labaratornaya1/CMakeFiles/labaratornaya1.dir/build.make labaratornaya1/CMakeFiles/labaratornaya1.dir/build
+.PHONY : labaratornaya1/fast
+
+#=============================================================================
+# Target rules for targets named labaratornaya2
+
+# Build rule for target.
+labaratornaya2: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labaratornaya2
+.PHONY : labaratornaya2
+
+# fast build rule for target.
+labaratornaya2/fast:
+	$(MAKE) $(MAKESILENT) -f labaratornaya2/CMakeFiles/labaratornaya2.dir/build.make labaratornaya2/CMakeFiles/labaratornaya2.dir/build
+.PHONY : labaratornaya2/fast
+
+#=============================================================================
+# Target rules for targets named labaratornaya3
+
+# Build rule for target.
+labaratornaya3: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labaratornaya3
+.PHONY : labaratornaya3
+
+# fast build rule for target.
+labaratornaya3/fast:
+	$(MAKE) $(MAKESILENT) -f labaratornaya3/CMakeFiles/labaratornaya3.dir/build.make labaratornaya3/CMakeFiles/labaratornaya3.dir/build
+.PHONY : labaratornaya3/fast
+
+#=============================================================================
+# Target rules for targets named labaratornaya4
+
+# Build rule for target.
+labaratornaya4: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labaratornaya4
+.PHONY : labaratornaya4
+
+# fast build rule for target.
+labaratornaya4/fast:
+	$(MAKE) $(MAKESILENT) -f labaratornaya4/CMakeFiles/labaratornaya4.dir/build.make labaratornaya4/CMakeFiles/labaratornaya4.dir/build
+.PHONY : labaratornaya4/fast
+
+#=============================================================================
+# Target rules for targets named labaratornaya5
+
+# Build rule for target.
+labaratornaya5: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labaratornaya5
+.PHONY : labaratornaya5
+
+# fast build rule for target.
+labaratornaya5/fast:
+	$(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labaratornaya5.dir/build.make labaratornaya5/CMakeFiles/labaratornaya5.dir/build
+.PHONY : labaratornaya5/fast
 
 funk.o: funk.cpp.o
 .PHONY : funk.o
 
 # target to build an object file
 funk.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/funk.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/funk.dir/build.make CMakeFiles/funk.dir/funk.cpp.o
 .PHONY : funk.cpp.o
 
 funk.i: funk.cpp.i
@@ -155,7 +207,7 @@ funk.i: funk.cpp.i
 
 # target to preprocess a source file
 funk.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/funk.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/funk.dir/build.make CMakeFiles/funk.dir/funk.cpp.i
 .PHONY : funk.cpp.i
 
 funk.s: funk.cpp.s
@@ -163,104 +215,8 @@ funk.s: funk.cpp.s
 
 # target to generate assembly for a file
 funk.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/funk.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/funk.dir/build.make CMakeFiles/funk.dir/funk.cpp.s
 .PHONY : funk.cpp.s
-
-labaratornaya2.o: labaratornaya2.cpp.o
-.PHONY : labaratornaya2.o
-
-# target to build an object file
-labaratornaya2.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/labaratornaya2.cpp.o
-.PHONY : labaratornaya2.cpp.o
-
-labaratornaya2.i: labaratornaya2.cpp.i
-.PHONY : labaratornaya2.i
-
-# target to preprocess a source file
-labaratornaya2.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/labaratornaya2.cpp.i
-.PHONY : labaratornaya2.cpp.i
-
-labaratornaya2.s: labaratornaya2.cpp.s
-.PHONY : labaratornaya2.s
-
-# target to generate assembly for a file
-labaratornaya2.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/labaratornaya2.cpp.s
-.PHONY : labaratornaya2.cpp.s
-
-labaratornaya3.o: labaratornaya3.cpp.o
-.PHONY : labaratornaya3.o
-
-# target to build an object file
-labaratornaya3.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/labaratornaya3.cpp.o
-.PHONY : labaratornaya3.cpp.o
-
-labaratornaya3.i: labaratornaya3.cpp.i
-.PHONY : labaratornaya3.i
-
-# target to preprocess a source file
-labaratornaya3.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/labaratornaya3.cpp.i
-.PHONY : labaratornaya3.cpp.i
-
-labaratornaya3.s: labaratornaya3.cpp.s
-.PHONY : labaratornaya3.s
-
-# target to generate assembly for a file
-labaratornaya3.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/labaratornaya3.cpp.s
-.PHONY : labaratornaya3.cpp.s
-
-labaratornaya4.o: labaratornaya4.cpp.o
-.PHONY : labaratornaya4.o
-
-# target to build an object file
-labaratornaya4.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/labaratornaya4.cpp.o
-.PHONY : labaratornaya4.cpp.o
-
-labaratornaya4.i: labaratornaya4.cpp.i
-.PHONY : labaratornaya4.i
-
-# target to preprocess a source file
-labaratornaya4.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/labaratornaya4.cpp.i
-.PHONY : labaratornaya4.cpp.i
-
-labaratornaya4.s: labaratornaya4.cpp.s
-.PHONY : labaratornaya4.s
-
-# target to generate assembly for a file
-labaratornaya4.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/labaratornaya4.cpp.s
-.PHONY : labaratornaya4.cpp.s
-
-main.o: main.cpp.o
-.PHONY : main.o
-
-# target to build an object file
-main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/main.cpp.o
-.PHONY : main.cpp.o
-
-main.i: main.cpp.i
-.PHONY : main.i
-
-# target to preprocess a source file
-main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/main.cpp.i
-.PHONY : main.cpp.i
-
-main.s: main.cpp.s
-.PHONY : main.s
-
-# target to generate assembly for a file
-main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lecture01_basics.dir/build.make CMakeFiles/lecture01_basics.dir/main.cpp.s
-.PHONY : main.cpp.s
 
 # Help Target
 help:
@@ -270,23 +226,15 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... labarotornaya5"
-	@echo "... lecture01_basics"
+	@echo "... funk"
+	@echo "... labaratornaya1"
+	@echo "... labaratornaya2"
+	@echo "... labaratornaya3"
+	@echo "... labaratornaya4"
+	@echo "... labaratornaya5"
 	@echo "... funk.o"
 	@echo "... funk.i"
 	@echo "... funk.s"
-	@echo "... labaratornaya2.o"
-	@echo "... labaratornaya2.i"
-	@echo "... labaratornaya2.s"
-	@echo "... labaratornaya3.o"
-	@echo "... labaratornaya3.i"
-	@echo "... labaratornaya3.s"
-	@echo "... labaratornaya4.o"
-	@echo "... labaratornaya4.i"
-	@echo "... labaratornaya4.s"
-	@echo "... main.o"
-	@echo "... main.i"
-	@echo "... main.s"
 .PHONY : help
 
 

@@ -117,25 +117,25 @@ depend:
 .PHONY : depend
 
 # Convenience name for target.
-labaratornaya5/CMakeFiles/labarotornaya5.dir/rule:
-	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labaratornaya5/CMakeFiles/labarotornaya5.dir/rule
-.PHONY : labaratornaya5/CMakeFiles/labarotornaya5.dir/rule
+labaratornaya5/CMakeFiles/labaratornaya5.dir/rule:
+	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labaratornaya5/CMakeFiles/labaratornaya5.dir/rule
+.PHONY : labaratornaya5/CMakeFiles/labaratornaya5.dir/rule
 
 # Convenience name for target.
-labarotornaya5: labaratornaya5/CMakeFiles/labarotornaya5.dir/rule
-.PHONY : labarotornaya5
+labaratornaya5: labaratornaya5/CMakeFiles/labaratornaya5.dir/rule
+.PHONY : labaratornaya5
 
 # fast build rule for target.
-labarotornaya5/fast:
-	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labarotornaya5.dir/build.make labaratornaya5/CMakeFiles/labarotornaya5.dir/build
-.PHONY : labarotornaya5/fast
+labaratornaya5/fast:
+	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labaratornaya5.dir/build.make labaratornaya5/CMakeFiles/labaratornaya5.dir/build
+.PHONY : labaratornaya5/fast
 
 labaratornaya5.o: labaratornaya5.cpp.o
 .PHONY : labaratornaya5.o
 
 # target to build an object file
 labaratornaya5.cpp.o:
-	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labarotornaya5.dir/build.make labaratornaya5/CMakeFiles/labarotornaya5.dir/labaratornaya5.cpp.o
+	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labaratornaya5.dir/build.make labaratornaya5/CMakeFiles/labaratornaya5.dir/labaratornaya5.cpp.o
 .PHONY : labaratornaya5.cpp.o
 
 labaratornaya5.i: labaratornaya5.cpp.i
@@ -143,7 +143,7 @@ labaratornaya5.i: labaratornaya5.cpp.i
 
 # target to preprocess a source file
 labaratornaya5.cpp.i:
-	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labarotornaya5.dir/build.make labaratornaya5/CMakeFiles/labarotornaya5.dir/labaratornaya5.cpp.i
+	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labaratornaya5.dir/build.make labaratornaya5/CMakeFiles/labaratornaya5.dir/labaratornaya5.cpp.i
 .PHONY : labaratornaya5.cpp.i
 
 labaratornaya5.s: labaratornaya5.cpp.s
@@ -151,7 +151,7 @@ labaratornaya5.s: labaratornaya5.cpp.s
 
 # target to generate assembly for a file
 labaratornaya5.cpp.s:
-	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labarotornaya5.dir/build.make labaratornaya5/CMakeFiles/labarotornaya5.dir/labaratornaya5.cpp.s
+	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labaratornaya5.dir/build.make labaratornaya5/CMakeFiles/labaratornaya5.dir/labaratornaya5.cpp.s
 .PHONY : labaratornaya5.cpp.s
 
 main.o: main.cpp.o
@@ -159,7 +159,7 @@ main.o: main.cpp.o
 
 # target to build an object file
 main.cpp.o:
-	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labarotornaya5.dir/build.make labaratornaya5/CMakeFiles/labarotornaya5.dir/main.cpp.o
+	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labaratornaya5.dir/build.make labaratornaya5/CMakeFiles/labaratornaya5.dir/main.cpp.o
 .PHONY : main.cpp.o
 
 main.i: main.cpp.i
@@ -167,7 +167,7 @@ main.i: main.cpp.i
 
 # target to preprocess a source file
 main.cpp.i:
-	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labarotornaya5.dir/build.make labaratornaya5/CMakeFiles/labarotornaya5.dir/main.cpp.i
+	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labaratornaya5.dir/build.make labaratornaya5/CMakeFiles/labaratornaya5.dir/main.cpp.i
 .PHONY : main.cpp.i
 
 main.s: main.cpp.s
@@ -175,7 +175,7 @@ main.s: main.cpp.s
 
 # target to generate assembly for a file
 main.cpp.s:
-	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labarotornaya5.dir/build.make labaratornaya5/CMakeFiles/labarotornaya5.dir/main.cpp.s
+	cd /home/noah/Документы/GitHub/my-cpp-project/build && $(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labaratornaya5.dir/build.make labaratornaya5/CMakeFiles/labaratornaya5.dir/main.cpp.s
 .PHONY : main.cpp.s
 
 # Help Target
@@ -186,7 +186,7 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... labarotornaya5"
+	@echo "... labaratornaya5"
 	@echo "... labaratornaya5.o"
 	@echo "... labaratornaya5.i"
 	@echo "... labaratornaya5.s"

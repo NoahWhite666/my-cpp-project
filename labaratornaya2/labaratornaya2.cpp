@@ -3,6 +3,7 @@
 
 #include <iostream>
 #include <string>
+
 using std::cout;
 using std::string;
 using std::cin;
@@ -12,7 +13,7 @@ using std::endl;
 
 void task1() {
 
-   /* printBigTitle("....ЛАБАРАТОРНАЯ №2....");
+    printBigTitle("....ЛАБАРАТОРНАЯ №2....");
     printTitle("1. ПОИСК МИН. И МАКС. ЧИСЛА");
 
     int n=0;
@@ -69,10 +70,9 @@ void task1() {
     cout << "Цифры: ";
     while (val > 0) {
         cout << val % 10 << ""; 
-        val =/ 10;
+        val /= 10;
     }
 
     printBlank();
     printBlank();
-    */
 }

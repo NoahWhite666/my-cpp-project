@@ -1,4 +1,5 @@
 #include "labaratornaya5.hpp"
+#include "funk.hpp"
 
 #include <iostream>
 #include <string>
@@ -13,8 +14,8 @@ int main(){
     printBlank();
     
     cout << "Введите число x: ";
-    uint1 n;
-    cin >> n;         
-    cout << "Ответ: " << digitUtils::countEvenDigits(n) << endl;
+    uint1 x;
+    cin >> x;         
+    cout << "Ответ: " << digitUtils::countEvenDigits(x) << endl;
     return 0;
 }
