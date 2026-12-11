@@ -9,6 +9,10 @@ using std::cin;
 using std::string;
 using std::endl;
 
+/**
+ * @brief Главная функция программы.
+ * @return Код завершения программы.
+ */
 int main(){
     printBigTitle("....ЛАБАРАТОРНАЯ №5....");
     printBlank();

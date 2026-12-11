@@ -1,5 +1,9 @@
 #include "labaratornaya3.hpp"
 
+/**
+ * @brief Главная функция программы.
+ * @return Код завершения программы.
+ */
 int main(){
      task2();
      task3();

@@ -10,6 +10,10 @@ using std::endl;
 using std::numeric_limits;
 using std::boolalpha;
 
+/**
+ * @brief Главная функция программы.
+ * @return Код завершения программы.
+ */
 int main(){
 
      printBigTitle("....ЛАБАРАТОРНАЯ №1....");
