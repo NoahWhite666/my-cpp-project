@@ -194,6 +194,45 @@ labaratornaya5/fast:
 	$(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labaratornaya5.dir/build.make labaratornaya5/CMakeFiles/labaratornaya5.dir/build
 .PHONY : labaratornaya5/fast
 
+#=============================================================================
+# Target rules for targets named labaratornaya6
+
+# Build rule for target.
+labaratornaya6: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labaratornaya6
+.PHONY : labaratornaya6
+
+# fast build rule for target.
+labaratornaya6/fast:
+	$(MAKE) $(MAKESILENT) -f labaratornaya6/CMakeFiles/labaratornaya6.dir/build.make labaratornaya6/CMakeFiles/labaratornaya6.dir/build
+.PHONY : labaratornaya6/fast
+
+#=============================================================================
+# Target rules for targets named labaratornaya7
+
+# Build rule for target.
+labaratornaya7: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labaratornaya7
+.PHONY : labaratornaya7
+
+# fast build rule for target.
+labaratornaya7/fast:
+	$(MAKE) $(MAKESILENT) -f labaratornaya7/CMakeFiles/labaratornaya7.dir/build.make labaratornaya7/CMakeFiles/labaratornaya7.dir/build
+.PHONY : labaratornaya7/fast
+
+#=============================================================================
+# Target rules for targets named labaratornaya8
+
+# Build rule for target.
+labaratornaya8: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labaratornaya8
+.PHONY : labaratornaya8
+
+# fast build rule for target.
+labaratornaya8/fast:
+	$(MAKE) $(MAKESILENT) -f labaratornaya8/CMakeFiles/labaratornaya8.dir/build.make labaratornaya8/CMakeFiles/labaratornaya8.dir/build
+.PHONY : labaratornaya8/fast
+
 funk.o: funk.cpp.o
 .PHONY : funk.o
 
@@ -232,6 +271,9 @@ help:
 	@echo "... labaratornaya3"
 	@echo "... labaratornaya4"
 	@echo "... labaratornaya5"
+	@echo "... labaratornaya6"
+	@echo "... labaratornaya7"
+	@echo "... labaratornaya8"
 	@echo "... funk.o"
 	@echo "... funk.i"
 	@echo "... funk.s"

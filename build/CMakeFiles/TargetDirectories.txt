@@ -16,3 +16,12 @@
 /home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya5/CMakeFiles/labaratornaya5.dir
 /home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya5/CMakeFiles/edit_cache.dir
 /home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya5/CMakeFiles/rebuild_cache.dir
+/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya6/CMakeFiles/labaratornaya6.dir
+/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya6/CMakeFiles/edit_cache.dir
+/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya6/CMakeFiles/rebuild_cache.dir
+/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya7/CMakeFiles/labaratornaya7.dir
+/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya7/CMakeFiles/edit_cache.dir
+/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya7/CMakeFiles/rebuild_cache.dir
+/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya8/CMakeFiles/labaratornaya8.dir
+/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya8/CMakeFiles/edit_cache.dir
+/home/noah/Документы/GitHub/my-cpp-project/build/labaratornaya8/CMakeFiles/rebuild_cache.dir

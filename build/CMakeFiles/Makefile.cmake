@@ -16,6 +16,9 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/home/noah/Документы/GitHub/my-cpp-project/labaratornaya3/CMakeLists.txt"
   "/home/noah/Документы/GitHub/my-cpp-project/labaratornaya4/CMakeLists.txt"
   "/home/noah/Документы/GitHub/my-cpp-project/labaratornaya5/CMakeLists.txt"
+  "/home/noah/Документы/GitHub/my-cpp-project/labaratornaya6/CMakeLists.txt"
+  "/home/noah/Документы/GitHub/my-cpp-project/labaratornaya7/CMakeLists.txt"
+  "/home/noah/Документы/GitHub/my-cpp-project/labaratornaya8/CMakeLists.txt"
   "/usr/share/cmake-3.28/Modules/CMakeCInformation.cmake"
   "/usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake"
   "/usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake"
@@ -50,6 +53,9 @@ set(CMAKE_MAKEFILE_PRODUCTS
   "labaratornaya3/CMakeFiles/CMakeDirectoryInformation.cmake"
   "labaratornaya4/CMakeFiles/CMakeDirectoryInformation.cmake"
   "labaratornaya5/CMakeFiles/CMakeDirectoryInformation.cmake"
+  "labaratornaya6/CMakeFiles/CMakeDirectoryInformation.cmake"
+  "labaratornaya7/CMakeFiles/CMakeDirectoryInformation.cmake"
+  "labaratornaya8/CMakeFiles/CMakeDirectoryInformation.cmake"
   )
 
 # Dependency information for all targets:
@@ -60,4 +66,7 @@ set(CMAKE_DEPEND_INFO_FILES
   "labaratornaya3/CMakeFiles/labaratornaya3.dir/DependInfo.cmake"
   "labaratornaya4/CMakeFiles/labaratornaya4.dir/DependInfo.cmake"
   "labaratornaya5/CMakeFiles/labaratornaya5.dir/DependInfo.cmake"
+  "labaratornaya6/CMakeFiles/labaratornaya6.dir/DependInfo.cmake"
+  "labaratornaya7/CMakeFiles/labaratornaya7.dir/DependInfo.cmake"
+  "labaratornaya8/CMakeFiles/labaratornaya8.dir/DependInfo.cmake"
   )

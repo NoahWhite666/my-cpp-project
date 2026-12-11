@@ -69,6 +69,9 @@ all: labaratornaya2/all
 all: labaratornaya3/all
 all: labaratornaya4/all
 all: labaratornaya5/all
+all: labaratornaya6/all
+all: labaratornaya7/all
+all: labaratornaya8/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -77,6 +80,9 @@ preinstall: labaratornaya2/preinstall
 preinstall: labaratornaya3/preinstall
 preinstall: labaratornaya4/preinstall
 preinstall: labaratornaya5/preinstall
+preinstall: labaratornaya6/preinstall
+preinstall: labaratornaya7/preinstall
+preinstall: labaratornaya8/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
@@ -86,6 +92,9 @@ clean: labaratornaya2/clean
 clean: labaratornaya3/clean
 clean: labaratornaya4/clean
 clean: labaratornaya5/clean
+clean: labaratornaya6/clean
+clean: labaratornaya7/clean
+clean: labaratornaya8/clean
 .PHONY : clean
 
 #=============================================================================
@@ -162,6 +171,51 @@ labaratornaya5/preinstall:
 # Recursive "clean" directory target.
 labaratornaya5/clean: labaratornaya5/CMakeFiles/labaratornaya5.dir/clean
 .PHONY : labaratornaya5/clean
+
+#=============================================================================
+# Directory level rules for directory labaratornaya6
+
+# Recursive "all" directory target.
+labaratornaya6/all: labaratornaya6/CMakeFiles/labaratornaya6.dir/all
+.PHONY : labaratornaya6/all
+
+# Recursive "preinstall" directory target.
+labaratornaya6/preinstall:
+.PHONY : labaratornaya6/preinstall
+
+# Recursive "clean" directory target.
+labaratornaya6/clean: labaratornaya6/CMakeFiles/labaratornaya6.dir/clean
+.PHONY : labaratornaya6/clean
+
+#=============================================================================
+# Directory level rules for directory labaratornaya7
+
+# Recursive "all" directory target.
+labaratornaya7/all: labaratornaya7/CMakeFiles/labaratornaya7.dir/all
+.PHONY : labaratornaya7/all
+
+# Recursive "preinstall" directory target.
+labaratornaya7/preinstall:
+.PHONY : labaratornaya7/preinstall
+
+# Recursive "clean" directory target.
+labaratornaya7/clean: labaratornaya7/CMakeFiles/labaratornaya7.dir/clean
+.PHONY : labaratornaya7/clean
+
+#=============================================================================
+# Directory level rules for directory labaratornaya8
+
+# Recursive "all" directory target.
+labaratornaya8/all: labaratornaya8/CMakeFiles/labaratornaya8.dir/all
+.PHONY : labaratornaya8/all
+
+# Recursive "preinstall" directory target.
+labaratornaya8/preinstall:
+.PHONY : labaratornaya8/preinstall
+
+# Recursive "clean" directory target.
+labaratornaya8/clean: labaratornaya8/CMakeFiles/labaratornaya8.dir/clean
+.PHONY : labaratornaya8/clean
 
 #=============================================================================
 # Target rules for target CMakeFiles/funk.dir
@@ -318,6 +372,84 @@ labaratornaya5: labaratornaya5/CMakeFiles/labaratornaya5.dir/rule
 labaratornaya5/CMakeFiles/labaratornaya5.dir/clean:
 	$(MAKE) $(MAKESILENT) -f labaratornaya5/CMakeFiles/labaratornaya5.dir/build.make labaratornaya5/CMakeFiles/labaratornaya5.dir/clean
 .PHONY : labaratornaya5/CMakeFiles/labaratornaya5.dir/clean
+
+#=============================================================================
+# Target rules for target labaratornaya6/CMakeFiles/labaratornaya6.dir
+
+# All Build rule for target.
+labaratornaya6/CMakeFiles/labaratornaya6.dir/all: CMakeFiles/funk.dir/all
+	$(MAKE) $(MAKESILENT) -f labaratornaya6/CMakeFiles/labaratornaya6.dir/build.make labaratornaya6/CMakeFiles/labaratornaya6.dir/depend
+	$(MAKE) $(MAKESILENT) -f labaratornaya6/CMakeFiles/labaratornaya6.dir/build.make labaratornaya6/CMakeFiles/labaratornaya6.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/noah/Документы/GitHub/my-cpp-project/build/CMakeFiles --progress-num=17,18,19 "Built target labaratornaya6"
+.PHONY : labaratornaya6/CMakeFiles/labaratornaya6.dir/all
+
+# Build rule for subdir invocation for target.
+labaratornaya6/CMakeFiles/labaratornaya6.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/noah/Документы/GitHub/my-cpp-project/build/CMakeFiles 5
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labaratornaya6/CMakeFiles/labaratornaya6.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/noah/Документы/GitHub/my-cpp-project/build/CMakeFiles 0
+.PHONY : labaratornaya6/CMakeFiles/labaratornaya6.dir/rule
+
+# Convenience name for target.
+labaratornaya6: labaratornaya6/CMakeFiles/labaratornaya6.dir/rule
+.PHONY : labaratornaya6
+
+# clean rule for target.
+labaratornaya6/CMakeFiles/labaratornaya6.dir/clean:
+	$(MAKE) $(MAKESILENT) -f labaratornaya6/CMakeFiles/labaratornaya6.dir/build.make labaratornaya6/CMakeFiles/labaratornaya6.dir/clean
+.PHONY : labaratornaya6/CMakeFiles/labaratornaya6.dir/clean
+
+#=============================================================================
+# Target rules for target labaratornaya7/CMakeFiles/labaratornaya7.dir
+
+# All Build rule for target.
+labaratornaya7/CMakeFiles/labaratornaya7.dir/all: CMakeFiles/funk.dir/all
+	$(MAKE) $(MAKESILENT) -f labaratornaya7/CMakeFiles/labaratornaya7.dir/build.make labaratornaya7/CMakeFiles/labaratornaya7.dir/depend
+	$(MAKE) $(MAKESILENT) -f labaratornaya7/CMakeFiles/labaratornaya7.dir/build.make labaratornaya7/CMakeFiles/labaratornaya7.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/noah/Документы/GitHub/my-cpp-project/build/CMakeFiles --progress-num=20,21,22 "Built target labaratornaya7"
+.PHONY : labaratornaya7/CMakeFiles/labaratornaya7.dir/all
+
+# Build rule for subdir invocation for target.
+labaratornaya7/CMakeFiles/labaratornaya7.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/noah/Документы/GitHub/my-cpp-project/build/CMakeFiles 5
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labaratornaya7/CMakeFiles/labaratornaya7.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/noah/Документы/GitHub/my-cpp-project/build/CMakeFiles 0
+.PHONY : labaratornaya7/CMakeFiles/labaratornaya7.dir/rule
+
+# Convenience name for target.
+labaratornaya7: labaratornaya7/CMakeFiles/labaratornaya7.dir/rule
+.PHONY : labaratornaya7
+
+# clean rule for target.
+labaratornaya7/CMakeFiles/labaratornaya7.dir/clean:
+	$(MAKE) $(MAKESILENT) -f labaratornaya7/CMakeFiles/labaratornaya7.dir/build.make labaratornaya7/CMakeFiles/labaratornaya7.dir/clean
+.PHONY : labaratornaya7/CMakeFiles/labaratornaya7.dir/clean
+
+#=============================================================================
+# Target rules for target labaratornaya8/CMakeFiles/labaratornaya8.dir
+
+# All Build rule for target.
+labaratornaya8/CMakeFiles/labaratornaya8.dir/all: CMakeFiles/funk.dir/all
+	$(MAKE) $(MAKESILENT) -f labaratornaya8/CMakeFiles/labaratornaya8.dir/build.make labaratornaya8/CMakeFiles/labaratornaya8.dir/depend
+	$(MAKE) $(MAKESILENT) -f labaratornaya8/CMakeFiles/labaratornaya8.dir/build.make labaratornaya8/CMakeFiles/labaratornaya8.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/noah/Документы/GitHub/my-cpp-project/build/CMakeFiles --progress-num=23,24,25 "Built target labaratornaya8"
+.PHONY : labaratornaya8/CMakeFiles/labaratornaya8.dir/all
+
+# Build rule for subdir invocation for target.
+labaratornaya8/CMakeFiles/labaratornaya8.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/noah/Документы/GitHub/my-cpp-project/build/CMakeFiles 5
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 labaratornaya8/CMakeFiles/labaratornaya8.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/noah/Документы/GitHub/my-cpp-project/build/CMakeFiles 0
+.PHONY : labaratornaya8/CMakeFiles/labaratornaya8.dir/rule
+
+# Convenience name for target.
+labaratornaya8: labaratornaya8/CMakeFiles/labaratornaya8.dir/rule
+.PHONY : labaratornaya8
+
+# clean rule for target.
+labaratornaya8/CMakeFiles/labaratornaya8.dir/clean:
+	$(MAKE) $(MAKESILENT) -f labaratornaya8/CMakeFiles/labaratornaya8.dir/build.make labaratornaya8/CMakeFiles/labaratornaya8.dir/clean
+.PHONY : labaratornaya8/CMakeFiles/labaratornaya8.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.
