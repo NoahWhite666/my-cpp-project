@@ -31,12 +31,9 @@ void Clear(Node* head) {
 }
 
 bool isPrime(int number) {
-    // 0 и 1 не являются простыми числами.
     if (number <= 1) {
         return false;
     }
-
-    // Если число делится на d, то оно не простое.
     for (int d = 2; d * d <= number; ++d) {
         if (number % d == 0) {
             return false;
@@ -48,7 +45,6 @@ bool isPrime(int number) {
 void RemoveMultiplesOfThree(Node* head) {
     Node* p = head;
     while (p->next != nullptr) {
-        // Число 3 оставляем, остальные числа, кратные 3, удаляем.
         if (p->next->value % 3 == 0 && p->next->value != 3) {
             Node* del = p->next;
             p->next = del->next;
@@ -62,7 +58,6 @@ void RemoveMultiplesOfThree(Node* head) {
 void DuplicatePrimes(Node* head) {
     Node* p = head->next;
     while (p != nullptr) {
-        // Если число простое, вставляем после него копию.
         if (isPrime(p->value)) {
             Node* copy = new Node;
             copy->value = p->value;
@@ -75,7 +70,6 @@ void DuplicatePrimes(Node* head) {
 }
 
 void Sort(Node* head) {
-    // Сравниваем значения и меняем их местами, пока не получится порядок по возрастанию.
     Node* p = head->next;
     while (p != nullptr) {
         Node* q = p->next;
@@ -92,7 +86,6 @@ void Sort(Node* head) {
 }
 
 void task8() {
-    printBigTitle("....ЛАБАРАТОРНАЯ №7....");
     printTitle("ОДНОСВЯЗНЫЙ СПИСОК");
 
     int n;
@@ -110,7 +103,6 @@ void task8() {
         int x;
         cin >> x;
 
-        // Проверяем, начинается ли число с цифры 1.
         int first = x;
         while (first >= 10) {
             first = first / 10;
@@ -119,7 +111,6 @@ void task8() {
             hasOne = true;
         }
 
-        // Добавляем число в конец списка.
         tail->next = new Node;
         tail = tail->next;
         tail->value = x;
@@ -127,10 +118,8 @@ void task8() {
     }
 
     if (hasOne) {
-        // Есть число, которое начинается с цифры 1, значит сортируем.
         Sort(head);
     } else {
-        // Иначе удаляем кратные 3 (кроме 3) и дублируем простые числа.
         RemoveMultiplesOfThree(head);
         DuplicatePrimes(head);
     }
